@@ -12,9 +12,15 @@ suppressPackageStartupMessages({
   library(logitr)
 })
 
-v2_dir <- "D:/PROJECT/NKCH2ND/CHOICESET/FTU_DCE_D_EFFICIENT_OUTPUT_V2"
-v3_dir <- "D:/PROJECT/NKCH2ND/CHOICESET/FTU_DCE_D_EFFICIENT_OUTPUT_V3"
+v3_dir <- if (file.exists("FTU_DCE_DESIGN_V3.R")) {
+  "."
+} else if (dir.exists("FTU_DCE_D_EFFICIENT_OUTPUT_V3")) {
+  "FTU_DCE_D_EFFICIENT_OUTPUT_V3"
+} else {
+  stop("Please run from FTU_DCE_D_EFFICIENT_OUTPUT_V3/ (or repo root).")
+}
 v3_data_dir <- file.path(v3_dir, "data")
+v2_dir <- file.path(v3_data_dir, "v2_base")
 if (!dir.exists(v3_data_dir)) dir.create(v3_data_dir, recursive = TRUE)
 
 t0 <- proc.time()

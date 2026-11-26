@@ -21,7 +21,7 @@
 | **SHA256 Verified** | `b0b0053baa1963b6d8a28c9642d50107ef9ce2f41c8b9a90e952846c8918b38a` |
 | **Install Scope** | `/CURRENTUSER` (không yêu cầu Administrator, không sửa System `PATH`) |
 
-Chi tiết `sessionInfo()` đầy đủ lưu tại [R_ENVIRONMENT_INFO.txt](file:///D:/PROJECT/NKCH2ND/CHOICESET/FTU_DCE_D_EFFICIENT_OUTPUT/R_ENVIRONMENT_INFO.txt).
+Chi tiết `sessionInfo()` đầy đủ lưu tại [R_ENVIRONMENT_INFO.txt](./R_ENVIRONMENT_INFO.txt).
 
 ---
 

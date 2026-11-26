@@ -18,4 +18,4 @@
 | **Phần IV (Pre-DCE)** | Nhận thức LEZ (`1` câu) + Thông tin chuẩn hóa lộ trình LEZ Hà Nội (`1` mô tả) | `2` | Hiển thị ngay trước khối thí nghiệm DCE. |
 | **Sau DCE (Post-DCE)** | `4` câu đánh giá độ tin cậy LEZ, độ chắc chắn, lý do giữ xe hiện tại, khả năng bỏ xe máy | `4` | Trong `FTU_QUALTRICS_QSF.qsf` (Phase 4) được giữ ở trạng thái `STAGED_INACTIVE`; trong `FTU_QUALTRICS_QSF_FINAL.qsf` (Phase 5) được kích hoạt sau khối DCE. |
 
-**Tổng cộng:** `49` phần tử câu hỏi/mô tả từ Word (đối chiếu 1-1 tại [FTU_WORD_TO_QID_MAP.csv](file:///D:/PROJECT/NKCH2ND/CHOICESET/FTU_DCE_D_EFFICIENT_OUTPUT/FTU_WORD_TO_QID_MAP.csv)).
+**Tổng cộng:** `49` phần tử câu hỏi/mô tả từ Word *(lưu ý: bảng ánh xạ V1 đã được thay thế bởi bản 85 câu hỏi tại [FTU_WORD_TO_QID_MAP_V3.csv](../../FTU_DCE_D_EFFICIENT_OUTPUT_V3/data/FTU_WORD_TO_QID_MAP_V3.csv))*.

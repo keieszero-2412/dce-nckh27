@@ -9,7 +9,7 @@
 
 ## 1. INSTALLED CORE PACKAGES (`109` packages total)
 
-Chi tiết toàn bộ 109 package lưu tại [R_PACKAGE_VERSIONS.csv](file:///D:/PROJECT/NKCH2ND/CHOICESET/FTU_DCE_D_EFFICIENT_OUTPUT/R_PACKAGE_VERSIONS.csv).
+Chi tiết toàn bộ 109 package lưu tại [R_PACKAGE_VERSIONS.csv](./R_PACKAGE_VERSIONS.csv).
 
 | Package | Version | Role in Project | Verification Status |
 | :--- | :--- | :--- | :--- |
