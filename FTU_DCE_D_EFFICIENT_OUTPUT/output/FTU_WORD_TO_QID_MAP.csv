@@ -1,0 +1,50 @@
+Word_Ref,Section,QID,DataExportTag,QuestionType,Structure,QuestionText_Preview
+Intro,Giới thiệu,QID1,INTRO_TEXT,DB,,<p><strong>KHẢO SÁT LỰA CHỌN PHƯƠNG TIỆN CỦA NGƯỜI DÙNG XE MÁY TẠI HÀ NỘI</strong></p><p>Chào Ông/Bà. Chúng tôi là nhóm 
+S0,Đồng thuận & Tuổi,QID2,S0_CONSENT,MC-SA,2 choices,S0. Ông/Bà đã từ đủ 18 tuổi trở lên và đồng ý tham gia khảo sát này không?
+Chú giải,Hướng dẫn,QID3,SURVEY_GUIDE,DB,,<p><strong>MỘT SỐ CHÚ GIẢI VÀ HƯỚNG DẪN KHI ĐIỀN KHẢO SÁT:</strong></p><ul><li><strong>Vùng phát thải thấp (LEZ):</stron
+Phần 0 - C1,Sàng lọc,QID4,C1_DRIVE_HN,MC-SA,2 choices,Hiện nay Ông/Bà có tự lái xe máy (xăng hoặc điện) làm phương tiện di chuyển (ít nhất 1 ngày/tuần) tại Hà Nội không?
+Phần 0 - C2,Phân nhóm,QID5,C2_VEHICLE_GROUP,MC-SA,3 choices,Hiện nay Ông/Bà đang sở hữu hoặc dùng thường xuyên loại xe máy nào?
+Phần 0 - C3.1,Phân nhóm,QID6,C3_1_EV_EXP,MC-SA,4 choices,Ông/Bà đã từng sử dụng/trải nghiệm xe điện ở mức độ nào dưới đây?
+Phần 0 - C3.2,Phân nhóm,QID7,C3_2_PAST_GAS,MC-SA,2 choices,"Trước đây, Ông/Bà đã từng thường xuyên trực tiếp sử dụng xe máy xăng để di chuyển chưa?"
+Phần I.1.1,Nhân khẩu học,QID8,I_1_WARD,TE,Text,Phường/Xã nơi Ông/Bà đang sinh sống hiện nay là: (VD: Phường Hoàn Kiếm/Xã Sóc Sơn)
+Phần I.1.2,Nhân khẩu học,QID9,I_1_STREET,TE,Text,Đường/Phố nơi Ông/Bà đang sinh sống hiện nay là: (VD: Đường Xuân Thủy/Phố Hàng Bông)
+Phần I.1.3,Nhân khẩu học,QID10,I_1_HOUSING,MC-SA,6 choices,Loại hình nhà ở hiện tại của Ông/Bà:
+Phần I.1.4,Nhân khẩu học,QID11,I_1_PARK_CHARGE,MC-SA,4 choices,"Tại chỗ Ông / Bà để xe qua đêm, có được phép sạc xe máy điện không?"
+Phần I.2.1,Nhân khẩu học,QID12,I_2_GENDER,MC-SA,2 choices,Giới tính của Ông/Bà là:
+Phần I.2.2,Nhân khẩu học,QID13,I_2_AGE,MC-SA,5 choices,Ông/Bà thuộc nhóm tuổi nào?
+Phần I.2.3,Nhân khẩu học,QID14,I_2_EDU,MC-SA,4 choices,Trình độ học vấn cao nhất của Ông/Bà là:
+Phần I.2.4,Nhân khẩu học,QID15,I_2_JOB,MC-SA,9 choices,Nghề nghiệp hiện tại của Ông/Bà là: (Vui lòng chọn 01 nghề nghiệp chiếm phần lớn thời gian /thu nhập chính của Ông/Bà hi
+Phần I.2.5,Nhân khẩu học,QID16,I_2_HHSIZE,MC-SA,4 choices,Số thành viên trong gia đình (người):
+Phần I.2.6,Nhân khẩu học,QID17,I_2_INCOME,MC-SA,5 choices,Tổng thu nhập bình quân hằng tháng của hộ gia đình Ông/Bà hiện nay thuộc khoảng nào dưới đây? (Tính tổng thu nhập hằng t
+Phần II.1.1,Xe xăng hiện tại,QID18,II_1_CC,MC-SA,3 choices,Dung tích xi-lanh của xe là bao nhiêu?
+Phần II.1.2,Xe xăng hiện tại,QID19,II_1_NEWPRICE,MC-SA,4 choices,"Nếu mua mới một chiếc xe cùng loại vào thời điểm hiện nay, giá khoảng bao nhiêu?"
+Phần II.1.3,Xe xăng hiện tại,QID20,II_1_TENURE,MC-SA,5 choices,Ông/Bà đã sử dụng chiếc xe máy hiện tại trong bao lâu?
+Phần II.1.4,Xe xăng hiện tại,QID21,II_1_NEWUSED,MC-SA,2 choices,"Khi mua/sở hữu chiếc xe này, Ông/Bà mua xe mới hay xe đã qua sử dụng (xe cũ)?"
+Phần II.1.5,Xe xăng hiện tại,QID22,II_1_MFGYEAR,MC-SA,5 choices,Chiếc xe máy xăng này được sản xuất trong khoảng thời gian nào?
+Phần II.1.(3),Xe xăng hiện tại,QID23,II_1_FUELCOST,MC-SA,5 choices,Chi phí xăng trung bình Ông/Bà chi trả hàng tháng:
+Phần II.1.(4),Xe xăng hiện tại,QID24,II_1_PAYMETHOD,MC-SA,5 choices,Chiếc xe máy xăng hiện tại của Ông/Bà được mua theo hình thức nào?
+Phần II.1.(5),Xe xăng hiện tại,QID25,II_1_DECIDER,MC-SA,3 choices,"Ai quyết định việc giữ, bán hay thay chiếc xe máy xăng Ông/Bà dùng nhiều nhất?"
+Phần II.2.5,Thói quen di chuyển,QID26,II_2_PURPOSE,MC-MA,6 choices,Mục đích chính mà Ông/Bà sử dụng xe máy tại Hà Nội là gì? (Câu này được chọn nhiều đáp án):
+Phần II.2.6,Thói quen di chuyển,QID27,II_2_DAILYKM,MC-SA,4 choices,Quãng đường di chuyển trung bình bằng xe máy xăng của Ông/Bà trong MỘT NGÀY:
+Phần II.2.7,Thói quen di chuyển,QID28,II_2_LONGTRIP,MC-SA,4 choices,"Trong 12 tháng qua, ông/Bà sử dụng xe máy cho các chuyến đi trên 40 km một chiều với tần suất như thế nào?"
+Phần II.2.8,Thói quen di chuyển,QID29,II_2_VD1_FREQ,MC-SA,6 choices,"Ông/Bà đi xe máy vào bên trong Vành đai 1 với tần suất nào? (Vành đai 1 gồm 9 phường: Hai Bà Trưng, Cửa Nam, Hoàn Kiếm, "
+Phần II.2.9,Thói quen di chuyển,QID30,II_2_VD1_PEAK,MC-SA,4 choices,"Trong những ngày Ông/Bà đi vào Vành đai 1, có bao nhiêu ngày Ông/Bà đi vào (hoặc đi ngang qua) đúng khung 6h - 9h sáng h"
+Phần III.A,Rào cản giá trị,QID31,III_A_VALUE,Matrix-Likert,5x5,A. Rào cản giá trị — Xin Ông/Bà cho biết mức độ đồng ý với các phát biểu sau:
+Phần III.B,Rào cản công nghệ,QID32,III_B_TECH,Matrix-Likert,7x5,B. Rào cản Công nghệ — Xin Ông/Bà cho biết mức độ đồng ý với các phát biểu sau:
+Phần III.C,Rào cản môi trường,QID33,III_C_ENV,Matrix-Likert,4x5,C. Rào cản môi trường — Xin Ông/Bà cho biết mức độ đồng ý với các phát biểu sau:
+Phần III.D,Rào cản tâm lý,QID34,III_D_PSYCH,Matrix-Likert,4x5,D. Rào cản tâm lý (Sự gắn kết với phương tiện hiện tại) — Xin Ông/Bà cho biết mức độ đồng ý với các phát biểu sau:
+Phần III - G1/G2.1,Nhóm dùng xe điện,QID35,G12_EV_TENURE,MC-SA,5 choices,Ông/Bà đã sử dụng chiếc xe máy điện hiện tại trong khoảng thời gian bao lâu?
+Phần III - G1/G2.2,Nhóm dùng xe điện,QID36,G12_CHARGE_MODE,MC-SA,4 choices,Ông/Bà nạp năng lượng cho xe máy điện chủ yếu bằng cách nào?
+Phần III - G1/G2.3,Nhóm dùng xe điện,QID37,G12_EV_REASON,MC-MA,10 choices,Lý do quan trọng khiến Ông/Bà bắt đầu sử dụng xe máy điện là gì?
+Phần III - G1/G2.4,Nhóm dùng xe điện,QID38,G12_INCENTIVE,MC-MA,6 choices,"Khi mua xe máy điện, Ông/Bà có nhận được khoản hỗ trợ / ưu đãi tài chính nào không?"
+Phần III - Chỉ G1.1,Chỉ G1,QID39,G1_OLD_GAS_DISP,MC-SA,6 choices,Chiếc xe máy xăng trước đây của Ông/Bà đã được xử lý như thế nào?
+Phần III - Chỉ G1.2,Chỉ G1,QID40,G1_OLD_GAS_TENURE,MC-SA,5 choices,"Trước khi bán/ngừng đi xe xăng, Ông/Bà đã sử dụng chiếc xe máy xăng cũ đó trong bao lâu?"
+Phần III - Chỉ G2.1,Chỉ G2,QID41,G2_KEEP_GAS_REASON,MC-MA,7 choices,Lý do chủ yếu khiến Ông/Bà vẫn duy trì sử dụng xe máy xăng bên cạnh xe điện là gì?
+Phần III - Chỉ G2.2,Chỉ G2,QID42,G2_USAGE_SHARE,MC-SA,5 choices,Ông/Bà dùng loại xe nào nhiều hơn?
+Phần III - Chỉ G2.3,Chỉ G2,QID43,G2_SWITCH_TRIGGER,MC-SA,7 choices,Điều kiện nào là quan trọng nhất để Ông/Bà quyết định bán chiếc xe máy xăng hiện tại và chuyển hẳn sang sử dụng xe máy đ
+Phần IV.1,Nhận thức LEZ,QID44,IV_LEZ_AWARENESS,MC-SA,3 choices,"Trước khảo sát này, Ông/Bà đã từng nghe về chính sách Vùng phát thải thấp (LEZ) áp dụng tại Hà Nội chưa?"
+Phần IV - Thông tin LEZ,Hướng dẫn DCE,QID45,IV_LEZ_CONTEXT,DB,,<p><strong>THÔNG TIN CHUẨN HÓA VỀ CHÍNH SÁCH LEZ (ĐỌC KỸ TRƯỚC KHI LÀM THÍ NGHIỆM)</strong></p><p>Ủy ban Nhân dân TP. Hà
+Sau DCE - 1,Sau DCE,QID46,POST_LEZ_BELIEF,MC-SA,5 choices,Ông/Bà tin rằng các quy định LEZ trong bài tập sẽ được Hà Nội áp dụng thật đến mức nào?
+Sau DCE - 2,Sau DCE,QID47,POST_CERTAINTY,MC-SA,5 choices,Ông/Bà chắc chắn đến mức nào về các lựa chọn vừa rồi?
+Sau DCE - 3,Sau DCE,QID48,POST_STATUSQUO_REASON,MC-SA,6 choices,[Nếu luôn chọn “Tiếp tục sử dụng xe máy xăng hiện tại” ở tất cả tình huống] Lý do chính là gì?
+Sau DCE - 4,Sau DCE,QID49,POST_MODE_SHIFT,MC-SA,5 choices,"Nếu xe máy xăng bị cấm vào Vành đai 1 trong giờ cao điểm, khả năng Ông/Bà thôi dùng xe máy làm phương tiện đi lại chính "

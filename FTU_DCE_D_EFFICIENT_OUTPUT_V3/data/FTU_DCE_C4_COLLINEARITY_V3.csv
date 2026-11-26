@@ -1,0 +1,9 @@
+"Metric","Value"
+"cor(cost_B, alt_B)",0.9978
+"VIF(cost_B) in Alt-Specific Cost Model",229.4342
+"VIF(alt_B) in Alt-Specific Cost Model",309.3007
+"Pooled Cost D-Error",0.4017
+"Pooled Cost SE(cost)",1.6276
+"Alt-Specific Cost D-Error",0.804
+"Alt-Specific Cost SE(cost_A)",1.7441
+"Alt-Specific Cost SE(cost_B)",14.3763

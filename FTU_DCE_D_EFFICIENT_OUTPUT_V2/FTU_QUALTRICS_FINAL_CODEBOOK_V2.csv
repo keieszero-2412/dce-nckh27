@@ -1,0 +1,86 @@
+QSF_Version,QID,DataExportTag,QuestionType,Selector,N_Choices,QuestionText_Preview
+V2,QID1,INTRO_TEXT,DB,TB,0,<p><strong>KHẢO SÁT LỰA CHỌN PHƯƠNG TIỆN CỦA NGƯỜI DÙNG XE MÁY TẠI HÀ NỘI</strong></p><p>Chào Ông/Bà. Chúng tôi là nhóm 
+V2,QID2,S0_CONSENT,MC,SAVR,2,S0. Ông/Bà đã từ đủ 18 tuổi trở lên và đồng ý tham gia khảo sát này không?
+V2,QID3,SURVEY_GUIDE,DB,TB,0,<p><strong>MỘT SỐ CHÚ GIẢI VÀ HƯỚNG DẪN KHI ĐIỀN KHẢO SÁT:</strong></p><ul><li><strong>Vùng phát thải thấp (LEZ):</stron
+V2,QID4,C1_DRIVE_HN,MC,SAVR,2,Hiện nay Ông/Bà có tự lái xe máy (xăng hoặc điện) làm phương tiện di chuyển (ít nhất 1 ngày/tuần) tại Hà Nội không?
+V2,QID5,C2_VEHICLE_GROUP,MC,SAVR,3,Hiện nay Ông/Bà đang sở hữu hoặc dùng thường xuyên loại xe máy nào?
+V2,QID6,C3_1_EV_EXP,MC,SAVR,4,Ông/Bà đã từng sử dụng/trải nghiệm xe điện ở mức độ nào dưới đây?
+V2,QID7,C3_2_PAST_GAS,MC,SAVR,2,"Trước đây, Ông/Bà đã từng thường xuyên trực tiếp sử dụng xe máy xăng để di chuyển chưa?"
+V2,QID8,I_1_WARD,TE,SL,0,Phường/Xã nơi Ông/Bà đang sinh sống hiện nay là: (VD: Phường Hoàn Kiếm/Xã Sóc Sơn)
+V2,QID9,I_1_STREET,TE,SL,0,Đường/Phố nơi Ông/Bà đang sinh sống hiện nay là: (VD: Đường Xuân Thủy/Phố Hàng Bông)
+V2,QID10,I_1_HOUSING,MC,SAVR,6,Loại hình nhà ở hiện tại của Ông/Bà:
+V2,QID11,I_1_PARK_CHARGE,MC,SAVR,4,"Tại chỗ Ông / Bà để xe qua đêm, có được phép sạc xe máy điện không?"
+V2,QID12,I_2_GENDER,MC,SAVR,2,Giới tính của Ông/Bà là:
+V2,QID13,I_2_AGE,MC,SAVR,5,Ông/Bà thuộc nhóm tuổi nào?
+V2,QID14,I_2_EDU,MC,SAVR,4,Trình độ học vấn cao nhất của Ông/Bà là:
+V2,QID15,I_2_JOB,MC,SAVR,9,Nghề nghiệp hiện tại của Ông/Bà là: (Vui lòng chọn 01 nghề nghiệp chiếm phần lớn thời gian /thu nhập chính của Ông/Bà hi
+V2,QID16,I_2_HHSIZE,MC,SAVR,4,Số thành viên trong gia đình (người):
+V2,QID17,I_2_INCOME,MC,SAVR,5,Tổng thu nhập bình quân hằng tháng của hộ gia đình Ông/Bà hiện nay thuộc khoảng nào dưới đây? (Tính tổng thu nhập hằng t
+V2,QID18,II_1_CC,MC,SAVR,3,Dung tích xi-lanh của xe là bao nhiêu?
+V2,QID19,II_1_NEWPRICE,MC,SAVR,4,"Nếu mua mới một chiếc xe cùng loại vào thời điểm hiện nay, giá khoảng bao nhiêu?"
+V2,QID20,II_1_TENURE,MC,SAVR,5,Ông/Bà đã sử dụng chiếc xe máy hiện tại trong bao lâu?
+V2,QID21,II_1_NEWUSED,MC,SAVR,2,"Khi mua/sở hữu chiếc xe này, Ông/Bà mua xe mới hay xe đã qua sử dụng (xe cũ)?"
+V2,QID22,II_1_MFGYEAR,MC,SAVR,5,Chiếc xe máy xăng này được sản xuất trong khoảng thời gian nào?
+V2,QID23,II_1_FUELCOST,MC,SAVR,5,Chi phí xăng trung bình Ông/Bà chi trả hàng tháng:
+V2,QID24,II_1_PAYMETHOD,MC,SAVR,5,Chiếc xe máy xăng hiện tại của Ông/Bà được mua theo hình thức nào?
+V2,QID25,II_1_DECIDER,MC,SAVR,3,"Ai quyết định việc giữ, bán hay thay chiếc xe máy xăng Ông/Bà dùng nhiều nhất?"
+V2,QID26,II_2_PURPOSE,MC,MAVR,6,Mục đích chính mà Ông/Bà sử dụng xe máy tại Hà Nội là gì? (Câu này được chọn nhiều đáp án):
+V2,QID27,II_2_DAILYKM,MC,SAVR,4,Quãng đường di chuyển trung bình bằng xe máy xăng của Ông/Bà trong MỘT NGÀY:
+V2,QID28,II_2_LONGTRIP,MC,SAVR,4,"Trong 12 tháng qua, ông/Bà sử dụng xe máy cho các chuyến đi trên 40 km một chiều với tần suất như thế nào?"
+V2,QID29,II_2_VD1_FREQ,MC,SAVR,6,"Ông/Bà đi xe máy vào bên trong Vành đai 1 với tần suất nào? (Vành đai 1 gồm 9 phường: Hai Bà Trưng, Cửa Nam, Hoàn Kiếm, "
+V2,QID30,II_2_VD1_PEAK,MC,SAVR,4,"Trong những ngày Ông/Bà đi vào Vành đai 1, có bao nhiêu ngày Ông/Bà đi vào (hoặc đi ngang qua) đúng khung 6h - 9h sáng h"
+V2,QID31,III_A_VALUE,Matrix,Likert,5,A. Rào cản giá trị — Xin Ông/Bà cho biết mức độ đồng ý với các phát biểu sau:
+V2,QID32,III_B_TECH,Matrix,Likert,7,B. Rào cản Công nghệ — Xin Ông/Bà cho biết mức độ đồng ý với các phát biểu sau:
+V2,QID33,III_C_ENV,Matrix,Likert,4,C. Rào cản môi trường — Xin Ông/Bà cho biết mức độ đồng ý với các phát biểu sau:
+V2,QID34,III_D_PSYCH,Matrix,Likert,4,D. Rào cản tâm lý (Sự gắn kết với phương tiện hiện tại) — Xin Ông/Bà cho biết mức độ đồng ý với các phát biểu sau:
+V2,QID35,G12_EV_TENURE,MC,SAVR,5,Ông/Bà đã sử dụng chiếc xe máy điện hiện tại trong khoảng thời gian bao lâu?
+V2,QID36,G12_CHARGE_MODE,MC,SAVR,4,Ông/Bà nạp năng lượng cho xe máy điện chủ yếu bằng cách nào?
+V2,QID37,G12_EV_REASON,MC,MAVR,10,Lý do quan trọng khiến Ông/Bà bắt đầu sử dụng xe máy điện là gì?
+V2,QID38,G12_INCENTIVE,MC,MAVR,6,"Khi mua xe máy điện, Ông/Bà có nhận được khoản hỗ trợ / ưu đãi tài chính nào không?"
+V2,QID39,G1_OLD_GAS_DISP,MC,SAVR,6,Chiếc xe máy xăng trước đây của Ông/Bà đã được xử lý như thế nào?
+V2,QID40,G1_OLD_GAS_TENURE,MC,SAVR,5,"Trước khi bán/ngừng đi xe xăng, Ông/Bà đã sử dụng chiếc xe máy xăng cũ đó trong bao lâu?"
+V2,QID41,G2_KEEP_GAS_REASON,MC,MAVR,7,Lý do chủ yếu khiến Ông/Bà vẫn duy trì sử dụng xe máy xăng bên cạnh xe điện là gì?
+V2,QID42,G2_USAGE_SHARE,MC,SAVR,5,Ông/Bà dùng loại xe nào nhiều hơn?
+V2,QID43,G2_SWITCH_TRIGGER,MC,SAVR,7,Điều kiện nào là quan trọng nhất để Ông/Bà quyết định bán chiếc xe máy xăng hiện tại và chuyển hẳn sang sử dụng xe máy đ
+V2,QID44,IV_LEZ_AWARENESS,MC,SAVR,3,"Trước khảo sát này, Ông/Bà đã từng nghe về chính sách Vùng phát thải thấp (LEZ) áp dụng tại Hà Nội chưa?"
+V2,QID45,IV_LEZ_CONTEXT,DB,TB,0,<p><strong>THÔNG TIN CHUẨN HÓA VỀ CHÍNH SÁCH LEZ (ĐỌC KỸ TRƯỚC KHI LÀM THÍ NGHIỆM)</strong></p><p>Ủy ban Nhân dân TP. Hà
+V2,QID46,DCE_P1_B1_Q1,MC,SAVR,3,<p><strong>Tình huống lựa chọn 1 / 6 (Bộ 1 — Mã tình huống 1)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đây
+V2,QID47,DCE_P1_B1_Q2,MC,SAVR,3,<p><strong>Tình huống lựa chọn 2 / 6 (Bộ 1 — Mã tình huống 2)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đây
+V2,QID48,DCE_P1_B1_Q3,MC,SAVR,3,<p><strong>Tình huống lựa chọn 3 / 6 (Bộ 1 — Mã tình huống 3)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đây
+V2,QID49,DCE_P1_B1_Q4,MC,SAVR,3,<p><strong>Tình huống lựa chọn 4 / 6 (Bộ 1 — Mã tình huống 4)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đây
+V2,QID50,DCE_P1_B1_Q5,MC,SAVR,3,<p><strong>Tình huống lựa chọn 5 / 6 (Bộ 1 — Mã tình huống 5)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đây
+V2,QID51,DCE_P1_B1_Q6,MC,SAVR,3,<p><strong>Tình huống lựa chọn 6 / 6 (Bộ 1 — Mã tình huống 6)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đây
+V2,QID52,DCE_P1_B2_Q1,MC,SAVR,3,<p><strong>Tình huống lựa chọn 1 / 6 (Bộ 2 — Mã tình huống 7)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đây
+V2,QID53,DCE_P1_B2_Q2,MC,SAVR,3,<p><strong>Tình huống lựa chọn 2 / 6 (Bộ 2 — Mã tình huống 8)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đây
+V2,QID54,DCE_P1_B2_Q3,MC,SAVR,3,<p><strong>Tình huống lựa chọn 3 / 6 (Bộ 2 — Mã tình huống 9)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đây
+V2,QID55,DCE_P1_B2_Q4,MC,SAVR,3,<p><strong>Tình huống lựa chọn 4 / 6 (Bộ 2 — Mã tình huống 10)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đâ
+V2,QID56,DCE_P1_B2_Q5,MC,SAVR,3,<p><strong>Tình huống lựa chọn 5 / 6 (Bộ 2 — Mã tình huống 11)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đâ
+V2,QID57,DCE_P1_B2_Q6,MC,SAVR,3,<p><strong>Tình huống lựa chọn 6 / 6 (Bộ 2 — Mã tình huống 12)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đâ
+V2,QID58,DCE_P1_B3_Q1,MC,SAVR,3,<p><strong>Tình huống lựa chọn 1 / 6 (Bộ 3 — Mã tình huống 13)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đâ
+V2,QID59,DCE_P1_B3_Q2,MC,SAVR,3,<p><strong>Tình huống lựa chọn 2 / 6 (Bộ 3 — Mã tình huống 14)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đâ
+V2,QID60,DCE_P1_B3_Q3,MC,SAVR,3,<p><strong>Tình huống lựa chọn 3 / 6 (Bộ 3 — Mã tình huống 15)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đâ
+V2,QID61,DCE_P1_B3_Q4,MC,SAVR,3,<p><strong>Tình huống lựa chọn 4 / 6 (Bộ 3 — Mã tình huống 16)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đâ
+V2,QID62,DCE_P1_B3_Q5,MC,SAVR,3,<p><strong>Tình huống lựa chọn 5 / 6 (Bộ 3 — Mã tình huống 17)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đâ
+V2,QID63,DCE_P1_B3_Q6,MC,SAVR,3,<p><strong>Tình huống lựa chọn 6 / 6 (Bộ 3 — Mã tình huống 18)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đâ
+V2,QID64,DCE_P1_B4_Q1,MC,SAVR,3,<p><strong>Tình huống lựa chọn 1 / 6 (Bộ 4 — Mã tình huống 19)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đâ
+V2,QID65,DCE_P1_B4_Q2,MC,SAVR,3,<p><strong>Tình huống lựa chọn 2 / 6 (Bộ 4 — Mã tình huống 20)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đâ
+V2,QID66,DCE_P1_B4_Q3,MC,SAVR,3,<p><strong>Tình huống lựa chọn 3 / 6 (Bộ 4 — Mã tình huống 21)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đâ
+V2,QID67,DCE_P1_B4_Q4,MC,SAVR,3,<p><strong>Tình huống lựa chọn 4 / 6 (Bộ 4 — Mã tình huống 22)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đâ
+V2,QID68,DCE_P1_B4_Q5,MC,SAVR,3,<p><strong>Tình huống lựa chọn 5 / 6 (Bộ 4 — Mã tình huống 23)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đâ
+V2,QID69,DCE_P1_B4_Q6,MC,SAVR,3,<p><strong>Tình huống lựa chọn 6 / 6 (Bộ 4 — Mã tình huống 24)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đâ
+V2,QID70,DCE_P1_B5_Q1,MC,SAVR,3,<p><strong>Tình huống lựa chọn 1 / 6 (Bộ 5 — Mã tình huống 25)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đâ
+V2,QID71,DCE_P1_B5_Q2,MC,SAVR,3,<p><strong>Tình huống lựa chọn 2 / 6 (Bộ 5 — Mã tình huống 26)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đâ
+V2,QID72,DCE_P1_B5_Q3,MC,SAVR,3,<p><strong>Tình huống lựa chọn 3 / 6 (Bộ 5 — Mã tình huống 27)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đâ
+V2,QID73,DCE_P1_B5_Q4,MC,SAVR,3,<p><strong>Tình huống lựa chọn 4 / 6 (Bộ 5 — Mã tình huống 28)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đâ
+V2,QID74,DCE_P1_B5_Q5,MC,SAVR,3,<p><strong>Tình huống lựa chọn 5 / 6 (Bộ 5 — Mã tình huống 29)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đâ
+V2,QID75,DCE_P1_B5_Q6,MC,SAVR,3,<p><strong>Tình huống lựa chọn 6 / 6 (Bộ 5 — Mã tình huống 30)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đâ
+V2,QID76,POST_LEZ_BELIEF,MC,SAVR,5,Ông/Bà tin rằng các quy định LEZ trong bài tập sẽ được Hà Nội áp dụng thật đến mức nào?
+V2,QID77,POST_CERTAINTY,MC,SAVR,5,Ông/Bà chắc chắn đến mức nào về các lựa chọn vừa rồi?
+V2,QID78,POST_STATUSQUO_REASON,MC,SAVR,6,[Nếu luôn chọn “Tiếp tục sử dụng xe máy xăng hiện tại” ở tất cả tình huống] Lý do chính là gì?
+V2,QID79,POST_MODE_SHIFT,MC,SAVR,5,"Nếu xe máy xăng bị cấm vào Vành đai 1 trong giờ cao điểm, khả năng Ông/Bà thôi dùng xe máy làm phương tiện đi lại chính "
+V2,QID80,DCE_P1_B6_Q1,MC,SAVR,3,<p><strong>Tình huống lựa chọn 1 / 6 (Bộ 6 — Mã tình huống 31)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đâ
+V2,QID81,DCE_P1_B6_Q2,MC,SAVR,3,<p><strong>Tình huống lựa chọn 2 / 6 (Bộ 6 — Mã tình huống 32)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đâ
+V2,QID82,DCE_P1_B6_Q3,MC,SAVR,3,<p><strong>Tình huống lựa chọn 3 / 6 (Bộ 6 — Mã tình huống 33)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đâ
+V2,QID83,DCE_P1_B6_Q4,MC,SAVR,3,<p><strong>Tình huống lựa chọn 4 / 6 (Bộ 6 — Mã tình huống 34)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đâ
+V2,QID84,DCE_P1_B6_Q5,MC,SAVR,3,<p><strong>Tình huống lựa chọn 5 / 6 (Bộ 6 — Mã tình huống 35)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đâ
+V2,QID85,DCE_P1_B6_Q6,MC,SAVR,3,<p><strong>Tình huống lựa chọn 6 / 6 (Bộ 6 — Mã tình huống 36)</strong></p><p>Nếu chỉ có ba lựa chọn phương tiện dưới đâ

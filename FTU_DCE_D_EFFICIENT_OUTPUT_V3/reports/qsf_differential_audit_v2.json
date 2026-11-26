@@ -1,0 +1,3801 @@
+{
+  "files": {
+    "DRAFT_FULL": {
+      "path": "D:\\PROJECT\\NKCH2ND\\CHOICESET\\FTU_DCE_D_EFFICIENT_OUTPUT_V3\\DRAFT_FULL.qsf",
+      "bytes": 227505,
+      "sha256": "C2867B9105A842C0181E97E0DC72E6DB40918F55A783CEEB1F79DF3923208B65",
+      "has_bom": false,
+      "crlf_count": 0,
+      "lf_only_count": 0
+    },
+    "V3_AUDITED": {
+      "path": "D:\\PROJECT\\NKCH2ND\\CHOICESET\\FTU_DCE_D_EFFICIENT_OUTPUT_V3\\data\\FTU_QUALTRICS_QSF_FINAL_V3_AUDITED.qsf",
+      "bytes": 278976,
+      "sha256": "CE0A64FF14D9A08452FFF5E5381828D99E7FFE806DF1FC9877CB23B32BA8BAA4",
+      "has_bom": false,
+      "crlf_count": 6579,
+      "lf_only_count": 0
+    },
+    "V3_AUDITED_REPAIRED_V2": {
+      "path": "D:\\PROJECT\\NKCH2ND\\CHOICESET\\FTU_DCE_D_EFFICIENT_OUTPUT_V3\\FTU_QUALTRICS_QSF_FINAL_V3_AUDITED_REPAIRED_V2.qsf",
+      "bytes": 282787,
+      "sha256": "6238C8CDE09C76EEED33248B76AC759256416C608C60175265289E92B4FC174C",
+      "has_bom": false,
+      "crlf_count": 6657,
+      "lf_only_count": 0
+    }
+  },
+  "recursive_field_counts": {
+    "DRAFT_FULL": 3572,
+    "V3_AUDITED": 5206,
+    "V3_AUDITED_REPAIRED_V2": 5262
+  },
+  "inventories": {
+    "DRAFT_FULL": {
+      "top_keys": [
+        "SurveyEntry",
+        "SurveyElements"
+      ],
+      "survey_entry_keys": [
+        "SurveyID",
+        "SurveyName",
+        "SurveyDescription",
+        "SurveyOwnerID",
+        "SurveyBrandID",
+        "DivisionID",
+        "SurveyLanguage",
+        "SurveyActiveResponseSet",
+        "SurveyStatus",
+        "SurveyStartDate",
+        "SurveyExpirationDate",
+        "SurveyCreationDate",
+        "CreatorID",
+        "LastModified",
+        "LastAccessed",
+        "LastActivated",
+        "Deleted"
+      ],
+      "total_elements": 84,
+      "element_counts": {
+        "BL": 1,
+        "FL": 1,
+        "PL": 1,
+        "PROJ": 1,
+        "QC": 1,
+        "RS": 1,
+        "SCO": 1,
+        "SO": 1,
+        "SQ": 75,
+        "STAT": 1
+      }
+    },
+    "V3_AUDITED": {
+      "top_keys": [
+        "SurveyEntry",
+        "SurveyElements"
+      ],
+      "survey_entry_keys": [
+        "SurveyID",
+        "SurveyName",
+        "SurveyDescription",
+        "SurveyOwnerID",
+        "SurveyBrandID",
+        "DivisionID",
+        "SurveyLanguage",
+        "SurveyActiveResponseSet",
+        "SurveyStatus",
+        "SurveyStartDate",
+        "SurveyExpirationDate",
+        "SurveyCreationDate",
+        "CreatorID",
+        "LastModified",
+        "SurveyType",
+        "LastAccessed",
+        "LastActivated",
+        "Deleted"
+      ],
+      "total_elements": 93,
+      "element_counts": {
+        "BL": 1,
+        "FL": 1,
+        "SO": 1,
+        "QC": 1,
+        "RS": 1,
+        "SCO": 1,
+        "STAT": 1,
+        "PROJ": 1,
+        "SQ": 85
+      }
+    },
+    "V3_AUDITED_REPAIRED_V2": {
+      "top_keys": [
+        "SurveyEntry",
+        "SurveyElements"
+      ],
+      "survey_entry_keys": [
+        "SurveyID",
+        "SurveyName",
+        "SurveyDescription",
+        "SurveyOwnerID",
+        "SurveyBrandID",
+        "DivisionID",
+        "SurveyLanguage",
+        "SurveyActiveResponseSet",
+        "SurveyStatus",
+        "SurveyStartDate",
+        "SurveyExpirationDate",
+        "SurveyCreationDate",
+        "CreatorID",
+        "LastModified",
+        "LastAccessed",
+        "LastActivated",
+        "Deleted"
+      ],
+      "total_elements": 93,
+      "element_counts": {
+        "BL": 1,
+        "FL": 1,
+        "SO": 1,
+        "QC": 1,
+        "RS": 1,
+        "SCO": 1,
+        "STAT": 1,
+        "PROJ": 1,
+        "SQ": 85
+      }
+    }
+  },
+  "validation_v2": {
+    "errors": [],
+    "bl_payload_type": "list",
+    "sq_count": 85,
+    "bl_count": 18,
+    "trash_blocks": [
+      "BL_9FtuTrash000000"
+    ],
+    "assigned_qid_count": 85,
+    "unique_assigned_qids": 85,
+    "unassigned_qids": [],
+    "fl_node_count": 42,
+    "fl_block_ref_count": 17,
+    "randomizer_count": 1,
+    "randomizer_child_counts": [
+      6
+    ],
+    "randomizer_subsets": [
+      1
+    ],
+    "display_logic_ref_count": 58
+  },
+  "total_schema_differences_vs_draft": 453,
+  "classification_counts": {
+    "INTENTIONAL_SURVEY_DIFFERENCE": 445,
+    "HARMLESS_DIFFERENCE": 8
+  },
+  "differences": [
+    {
+      "element": "SurveyEntry",
+      "path": "SurveyEntry.SurveyDescription",
+      "draft_type": "str",
+      "v2_type": "NoneType",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific metadata/IDs (all validated to 18-char Qualtrics format and matching SO.SkinLibrary)."
+    },
+    {
+      "element": "BL",
+      "path": "BL.Payload[].BlockElements[]",
+      "draft_type": "list[1]",
+      "v2_type": "list[6]",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific block structure, descriptions, or block options."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[]",
+      "draft_type": "list[17]",
+      "v2_type": "list[14]",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].BranchLogic.0.0.Description",
+      "draft_type": "str",
+      "v2_type": null,
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].BranchLogic.0.1",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].BranchLogic.0.1.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].BranchLogic.0.1.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].BranchLogic.0.1.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].BranchLogic.0.1.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].BranchLogic.0.1.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].BranchLogic.0.1.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].BranchLogic.0.1.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].BranchLogic.0.1.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].BranchLogic.0.1.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].EmbeddedData[]",
+      "draft_type": "list[1]",
+      "v2_type": "list[11]",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].EmbeddedData[].Value",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].EndingType",
+      "draft_type": "str",
+      "v2_type": null,
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].EvenPresentation",
+      "draft_type": "bool",
+      "v2_type": null,
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].BranchLogic",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].BranchLogic.0",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].BranchLogic.0.0",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].BranchLogic.0.0.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].BranchLogic.0.0.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].BranchLogic.0.0.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].BranchLogic.0.0.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].BranchLogic.0.0.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].BranchLogic.0.0.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].BranchLogic.0.0.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].BranchLogic.0.0.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].BranchLogic.0.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].BranchLogic.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].Description",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].EvenPresentation",
+      "draft_type": null,
+      "v2_type": "bool",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].Flow",
+      "draft_type": null,
+      "v2_type": "list",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].Flow[]",
+      "draft_type": null,
+      "v2_type": "list[6]",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].Flow[].EmbeddedData",
+      "draft_type": null,
+      "v2_type": "list",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].Flow[].EmbeddedData[]",
+      "draft_type": null,
+      "v2_type": "list[9]",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].Flow[].EmbeddedData[].AnalyzeText",
+      "draft_type": null,
+      "v2_type": "bool",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].Flow[].EmbeddedData[].DataVisibility",
+      "draft_type": null,
+      "v2_type": "list",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].Flow[].EmbeddedData[].DataVisibility[]",
+      "draft_type": null,
+      "v2_type": "list[0]",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].Flow[].EmbeddedData[].Description",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].Flow[].EmbeddedData[].Field",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].Flow[].EmbeddedData[].Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].Flow[].EmbeddedData[].Value",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].Flow[].EmbeddedData[].VariableType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].Flow[].FlowID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].Flow[].ID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].Flow[].Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Flow[].SubSet",
+      "draft_type": null,
+      "v2_type": "int",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Options",
+      "draft_type": "dict",
+      "v2_type": null,
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Options.Advanced",
+      "draft_type": "str",
+      "v2_type": null,
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Options.ResponseFlag",
+      "draft_type": "str",
+      "v2_type": null,
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].Options.SurveyTermination",
+      "draft_type": "str",
+      "v2_type": null,
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "FL",
+      "path": "FL.Payload.Flow[].SubSet",
+      "draft_type": "int",
+      "v2_type": null,
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific Survey Flow (branches, embedded data, block randomizer, blocks)."
+    },
+    {
+      "element": "PL",
+      "path": "PL.Element",
+      "draft_type": "str",
+      "v2_type": null,
+      "classification": "HARMLESS_DIFFERENCE",
+      "reason": "Preview Link (PL) is account/brand-generated preview metadata in DRAFT_FULL; intentionally omitted to avoid fabricating PreviewID."
+    },
+    {
+      "element": "PL",
+      "path": "PL.Payload",
+      "draft_type": "dict",
+      "v2_type": null,
+      "classification": "HARMLESS_DIFFERENCE",
+      "reason": "Preview Link (PL) is account/brand-generated preview metadata in DRAFT_FULL; intentionally omitted to avoid fabricating PreviewID."
+    },
+    {
+      "element": "PL",
+      "path": "PL.Payload.PreviewID",
+      "draft_type": "str",
+      "v2_type": null,
+      "classification": "HARMLESS_DIFFERENCE",
+      "reason": "Preview Link (PL) is account/brand-generated preview metadata in DRAFT_FULL; intentionally omitted to avoid fabricating PreviewID."
+    },
+    {
+      "element": "PL",
+      "path": "PL.Payload.PreviewType",
+      "draft_type": "str",
+      "v2_type": null,
+      "classification": "HARMLESS_DIFFERENCE",
+      "reason": "Preview Link (PL) is account/brand-generated preview metadata in DRAFT_FULL; intentionally omitted to avoid fabricating PreviewID."
+    },
+    {
+      "element": "PL",
+      "path": "PL.PrimaryAttribute",
+      "draft_type": "str",
+      "v2_type": null,
+      "classification": "HARMLESS_DIFFERENCE",
+      "reason": "Preview Link (PL) is account/brand-generated preview metadata in DRAFT_FULL; intentionally omitted to avoid fabricating PreviewID."
+    },
+    {
+      "element": "PL",
+      "path": "PL.SecondaryAttribute",
+      "draft_type": "NoneType",
+      "v2_type": null,
+      "classification": "HARMLESS_DIFFERENCE",
+      "reason": "Preview Link (PL) is account/brand-generated preview metadata in DRAFT_FULL; intentionally omitted to avoid fabricating PreviewID."
+    },
+    {
+      "element": "PL",
+      "path": "PL.SurveyID",
+      "draft_type": "str",
+      "v2_type": null,
+      "classification": "HARMLESS_DIFFERENCE",
+      "reason": "Preview Link (PL) is account/brand-generated preview metadata in DRAFT_FULL; intentionally omitted to avoid fabricating PreviewID."
+    },
+    {
+      "element": "PL",
+      "path": "PL.TertiaryAttribute",
+      "draft_type": "NoneType",
+      "v2_type": null,
+      "classification": "HARMLESS_DIFFERENCE",
+      "reason": "Preview Link (PL) is account/brand-generated preview metadata in DRAFT_FULL; intentionally omitted to avoid fabricating PreviewID."
+    },
+    {
+      "element": "SO",
+      "path": "SO.Payload.AvailableLanguages.EN",
+      "draft_type": "list",
+      "v2_type": null,
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey Options tailored for FTU DCE survey."
+    },
+    {
+      "element": "SO",
+      "path": "SO.Payload.AvailableLanguages.EN[]",
+      "draft_type": "list[0]",
+      "v2_type": null,
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey Options tailored for FTU DCE survey."
+    },
+    {
+      "element": "SO",
+      "path": "SO.Payload.AvailableLanguages.VI",
+      "draft_type": null,
+      "v2_type": "list",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey Options tailored for FTU DCE survey."
+    },
+    {
+      "element": "SO",
+      "path": "SO.Payload.AvailableLanguages.VI[]",
+      "draft_type": null,
+      "v2_type": "list[0]",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey Options tailored for FTU DCE survey."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.ChoiceOrder[]",
+      "draft_type": "list[2]",
+      "v2_type": "list[3]",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.Choices.10",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.Choices.10.Display",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.Choices.10.TextEntry",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.Choices.4.TextEntrySize",
+      "draft_type": "str",
+      "v2_type": null,
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.Choices.5.TextEntry",
+      "draft_type": "str",
+      "v2_type": null,
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.Choices.5.TextEntrySize",
+      "draft_type": "str",
+      "v2_type": null,
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.Choices.6.TextEntry",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.Choices.7.TextEntry",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.Choices.8",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.Choices.8.Display",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.Choices.9",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.Choices.9.Display",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.0",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.0.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.0.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.0.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.0.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.0.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.0.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.0.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.0.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.1",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.1.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.1.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.1.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.1.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.1.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.1.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.1.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.1.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.1.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.2",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.2.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.2.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.2.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.2.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.2.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.2.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.2.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.2.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.2.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.3",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.3.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.3.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.3.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.3.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.3.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.3.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.3.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.3.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.3.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.4",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.4.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.4.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.4.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.4.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.4.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.4.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.4.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.4.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.4.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.5",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.5.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.5.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.5.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.5.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.5.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.5.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.5.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.5.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.5.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.0.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.0",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.0.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.0.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.0.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.0.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.0.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.0.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.0.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.0.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.1",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.1.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.1.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.1.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.1.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.1.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.1.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.1.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.1.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.1.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.2",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.2.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.2.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.2.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.2.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.2.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.2.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.2.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.2.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.2.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.3",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.3.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.3.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.3.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.3.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.3.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.3.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.3.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.3.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.3.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.4",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.4.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.4.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.4.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.4.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.4.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.4.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.4.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.4.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.4.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.5",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.5.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.5.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.5.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.5.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.5.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.5.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.5.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.5.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.5.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.1.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.0",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.0.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.0.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.0.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.0.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.0.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.0.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.0.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.0.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.1",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.1.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.1.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.1.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.1.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.1.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.1.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.1.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.1.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.1.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.2",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.2.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.2.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.2.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.2.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.2.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.2.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.2.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.2.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.2.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.3",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.3.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.3.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.3.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.3.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.3.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.3.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.3.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.3.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.3.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.4",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.4.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.4.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.4.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.4.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.4.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.4.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.4.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.4.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.4.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.5",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.5.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.5.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.5.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.5.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.5.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.5.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.5.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.5.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.5.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.2.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.0",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.0.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.0.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.0.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.0.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.0.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.0.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.0.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.0.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.1",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.1.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.1.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.1.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.1.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.1.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.1.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.1.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.1.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.1.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.2",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.2.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.2.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.2.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.2.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.2.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.2.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.2.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.2.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.2.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.3",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.3.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.3.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.3.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.3.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.3.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.3.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.3.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.3.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.3.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.4",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.4.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.4.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.4.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.4.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.4.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.4.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.4.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.4.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.4.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.5",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.5.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.5.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.5.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.5.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.5.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.5.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.5.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.5.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.5.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.3.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.0",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.0.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.0.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.0.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.0.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.0.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.0.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.0.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.0.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.1",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.1.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.1.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.1.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.1.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.1.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.1.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.1.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.1.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.1.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.2",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.2.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.2.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.2.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.2.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.2.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.2.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.2.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.2.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.2.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.3",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.3.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.3.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.3.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.3.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.3.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.3.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.3.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.3.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.3.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.4",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.4.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.4.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.4.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.4.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.4.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.4.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.4.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.4.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.4.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.5",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.5.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.5.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.5.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.5.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.5.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.5.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.5.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.5.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.5.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.4.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.0",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.0.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.0.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.0.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.0.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.0.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.0.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.0.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.0.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.1",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.1.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.1.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.1.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.1.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.1.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.1.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.1.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.1.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.1.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.2",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.2.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.2.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.2.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.2.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.2.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.2.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.2.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.2.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.2.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.3",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.3.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.3.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.3.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.3.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.3.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.3.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.3.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.3.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.3.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.4",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.4.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.4.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.4.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.4.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.4.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.4.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.4.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.4.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.4.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.5",
+      "draft_type": null,
+      "v2_type": "dict",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.5.ChoiceLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.5.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.5.LeftOperand",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.5.LogicType",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.5.Operator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.5.QuestionID",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.5.QuestionIDFromLocator",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.5.QuestionIsInLoop",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.5.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.Conjuction",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.5.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.Type",
+      "draft_type": null,
+      "v2_type": "str",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    },
+    {
+      "element": "SQ",
+      "path": "SQ.Payload.DisplayLogic.inPage",
+      "draft_type": null,
+      "v2_type": "bool",
+      "classification": "INTENTIONAL_SURVEY_DIFFERENCE",
+      "reason": "Survey-specific question content, choices, recodes, or logic."
+    }
+  ]
+}

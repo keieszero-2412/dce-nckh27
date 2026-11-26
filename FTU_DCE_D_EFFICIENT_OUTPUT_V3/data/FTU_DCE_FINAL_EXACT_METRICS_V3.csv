@@ -1,0 +1,3 @@
+"Scenario","Total_Sets","N_Blocks","Sets_Per_Block","DB_Error","D_Error_Null","DB_Norm_Per_Set","Min_Eig_Zero","Cond_Zero","Rank","Rank_NL","Global_Balance","Block_Balance","Min_B_Combs","Max_Abs_Cor_B","Duplicates","Block_Miss_Count"
+"P1",36,6,6,0.427041,0.29588,15.3735,0.080409,5848.13,10,16,1,0.8278,10,0.135,0,0
+"P2",36,6,6,0.408732,0.304577,14.7144,0.06986,4212.99,10,16,1,0.81,9,0.1635,0,0
