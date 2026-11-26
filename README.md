@@ -1,8 +1,10 @@
-# FTU Motorcycle Choice Experiment & Qualtrics Survey (`CHOICESET`)
+# FTU Motorcycle Choice Experiment (`CHOICESET`)
 
 - **Hợp đồng nghiên cứu:** [AGENT_CONTRACT.md](file:///D:/PROJECT/NKCH2ND/CHOICESET/AGENT_CONTRACT.md) (`v2.0.0`)
-- **Sản phẩm cuối cùng (Qualtrics QSF V3):** [FTU_QUALTRICS_QSF_FINAL_V3_AUDITED_REPAIRED_V2.qsf](file:///D:/PROJECT/NKCH2ND/CHOICESET/FTU_DCE_D_EFFICIENT_OUTPUT_V3/FTU_QUALTRICS_QSF_FINAL_V3_AUDITED_REPAIRED_V2.qsf)
-- **Dữ liệu thiết kế DCE V3:** [FTU_DCE_D_EFFICIENT_OUTPUT_V3/data/](file:///D:/PROJECT/NKCH2ND/CHOICESET/FTU_DCE_D_EFFICIENT_OUTPUT_V3/data/) (xem chi tiết tại [FTU_DCE_D_EFFICIENT_OUTPUT_V3/README.md](file:///D:/PROJECT/NKCH2ND/CHOICESET/FTU_DCE_D_EFFICIENT_OUTPUT_V3/README.md))
+- **Output cuối cùng của thiết kế DCE (V3):**
+  - Kết quả tổng hợp R (`.rds`): [FTU_DCE_FINAL_RESULT_V3.rds](file:///D:/PROJECT/NKCH2ND/CHOICESET/FTU_DCE_D_EFFICIENT_OUTPUT_V3/data/FTU_DCE_FINAL_RESULT_V3.rds)
+  - Bảng hiển thị & ma trận thiết kế (`FTU_DCE_*_V3.csv`): [FTU_DCE_D_EFFICIENT_OUTPUT_V3/data/](file:///D:/PROJECT/NKCH2ND/CHOICESET/FTU_DCE_D_EFFICIENT_OUTPUT_V3/data/) (`FTU_DCE_DESIGN_DISPLAY_V3.csv`, `FTU_DCE_DESIGN_LONG_V3.csv`, `FTU_DCE_DESIGN_CODEBOOK_V3.csv`, `FTU_DCE_DESIGN_COMPARISON_V3.csv`, `FTU_DCE_FINAL_EXACT_METRICS_V3.csv`, `FTU_DCE_C4_COLLINEARITY_V3.csv`, `FTU_DCE_POWER_SIMULATION_V3.csv`)
+- *(Nhánh QSF/Qualtrics đã được loại bỏ khỏi repository; chỉ giữ phần thiết kế & chẩn đoán DCE bằng R).*
 
 ---
 
@@ -20,31 +22,18 @@ CHOICESET/
 └── FTU_DCE_D_EFFICIENT_OUTPUT_V3/    # Phiên bản chính thức (V3 — tự chạy độc lập)
     ├── AGENT_CONTRACT.md
     ├── README.md
-    ├── DRAFT_FULL.qsf
-    ├── FTU_QUALTRICS_QSF_FINAL_V3_AUDITED_REPAIRED_V2.qsf
-    ├── FTU_DCE_DESIGN_V3.R
-    ├── FTU_QSF_BUILD_V3.py
-    ├── data/                         # Dữ liệu V3 + v2_base/ (input V2 cho V3)
-    ├── scripts/                      # Script sửa lỗi, kiểm định & diagnostics/
-    └── reports/                      # Báo cáo audit & đối chiếu V3
+    ├── FTU_DCE_DESIGN_V3.R           # Script R chính tái lập thiết kế & chẩn đoán V3
+    ├── data/                         # Output DCE V3 (.rds, .csv, .log) + v2_base/ (input V2 cho V3)
+    └── reports/                      # AUDIT_FIX_REPORT_V3.md
 ```
 
 ---
 
-## Cách tái lập & kiểm định nhanh
+## Cách chạy tái lập thiết kế DCE (`FTU_DCE_DESIGN_V3.R`)
 
-**Chạy toàn bộ các lệnh từ thư mục `FTU_DCE_D_EFFICIENT_OUTPUT_V3/`:**
+Chạy từ thư mục `FTU_DCE_D_EFFICIENT_OUTPUT_V3/` (script đọc dữ liệu nền V2 tại `data/v2_base/` và xuất toàn bộ kết quả V3 vào `data/`):
 
 ```powershell
 cd FTU_DCE_D_EFFICIENT_OUTPUT_V3
-python FTU_QSF_BUILD_V3.py
-python scripts/audit_and_fix_v3_qsf.py
-python scripts/repair_v3_audited_v2.py
-python scripts/independent_audit_v2.py
-```
-
-Để tái lập phần R (`FTU_DCE_DESIGN_V3.R`, chạy từ `FTU_DCE_D_EFFICIENT_OUTPUT_V3/`):
-
-```powershell
 Rscript.exe FTU_DCE_DESIGN_V3.R
 ```
