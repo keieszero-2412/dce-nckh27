@@ -21,13 +21,13 @@
 | **Installer Source** | `https://cloud.r-project.org/bin/windows/base/old/4.6.2/R-4.6.2-win.exe` |
 | **Installer SHA256** | `b0b0053baa1963b6d8a28c9642d50107ef9ce2f41c8b9a90e952846c8918b38a` (Verified) |
 
-Chi tiết `sessionInfo()` được lưu tại [R_ENVIRONMENT_INFO.txt](file:///D:/PROJECT/NKCH2ND/CHOICESET/FTU_DCE_D_EFFICIENT_OUTPUT/R_ENVIRONMENT_INFO.txt).
+Chi tiết `sessionInfo()` được lưu tại [R_ENVIRONMENT_INFO.txt](./R_ENVIRONMENT_INFO.txt).
 
 ---
 
 ## 2. PACKAGE AUDIT & VERSION INVENTORY
 
-Tổng cộng `109` packages đã cài đặt (CRAN binary repo `https://cloud.r-project.org`), chi tiết tại [R_PACKAGE_VERSIONS.csv](file:///D:/PROJECT/NKCH2ND/CHOICESET/FTU_DCE_D_EFFICIENT_OUTPUT/R_PACKAGE_VERSIONS.csv).
+Tổng cộng `109` packages đã cài đặt (CRAN binary repo `https://cloud.r-project.org`), chi tiết tại [R_PACKAGE_VERSIONS.csv](./R_PACKAGE_VERSIONS.csv).
 
 | Package | Installed Version | Role | Key Exported Functions Verified |
 | :--- | :--- | :--- | :--- |
