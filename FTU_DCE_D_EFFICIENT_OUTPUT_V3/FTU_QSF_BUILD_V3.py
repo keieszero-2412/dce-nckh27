@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """
 FTU_QSF_BUILD_V3.py — Reproducible Qualtrics QSF V3 Builder (Relative Paths)
-Reads:  ./FTU_DCE_DESIGN_DISPLAY_V3.csv
-        ../FTU_DCE_D_EFFICIENT_OUTPUT_V2/FTU_QUALTRICS_QSF_FINAL_V2.qsf
-Writes: ./FTU_QUALTRICS_QSF_FINAL_V3.qsf
-        ./FTU_QUALTRICS_FINAL_CODEBOOK_V3.csv
-        ./FTU_WORD_TO_QID_MAP_V3.csv
+Reads:  ./data/FTU_DCE_DESIGN_DISPLAY_V3.csv
+        ./data/v2_base/FTU_QUALTRICS_QSF_FINAL_V2.qsf
+Writes: ./data/FTU_QUALTRICS_QSF_FINAL_V3.qsf
+        ./data/FTU_QUALTRICS_FINAL_CODEBOOK_V3.csv
+        ./data/FTU_WORD_TO_QID_MAP_V3.csv
 """
 import copy
 import csv
@@ -15,7 +15,7 @@ import pathlib
 
 BASE_DIR = pathlib.Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "data"
-V2_QSF_PATH = BASE_DIR.parent / "FTU_DCE_D_EFFICIENT_OUTPUT_V2" / "FTU_QUALTRICS_QSF_FINAL_V2.qsf"
+V2_QSF_PATH = DATA_DIR / "v2_base" / "FTU_QUALTRICS_QSF_FINAL_V2.qsf"
 DISPLAY_V3_PATH = DATA_DIR / "FTU_DCE_DESIGN_DISPLAY_V3.csv"
 
 qsf_v3 = json.loads(V2_QSF_PATH.read_text(encoding="utf-8"))
